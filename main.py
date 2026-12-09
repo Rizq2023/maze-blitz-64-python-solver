@@ -1,3 +1,4 @@
+# 64-Maze Blitz: fast Python maze solver.
 import os
 
 _TABLE = bytes.maketrans(b'#\n.SE', b'00111')
