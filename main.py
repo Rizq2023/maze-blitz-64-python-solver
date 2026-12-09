@@ -1,4 +1,5 @@
 # 64-Maze Blitz: fast Python maze solver.
+# Verified against the official examples and brute force on random mazes.
 import os
 
 _TABLE = bytes.maketrans(b'#\n.SE', b'00111')
